@@ -105,11 +105,6 @@ Flask + Flask-SocketIO ｜ HTML/CSS/JS ｜ OpenCV/PIL ｜ Socket.IO
 - **v2.1** — 2025/12/01：新增 YOLO11 集成；优化标注工具、标签管理与数据集导出
 - **v2.0** — 2025/11/29：从 Django 迁移到 Flask，支持视频帧提取、LabelMe 导入、YOLO 导出
 
-### v1.0 — 2025/02/17
-- 基础图像标注（矩形、多边形），Python + Django
-- v1.0 分支：https://gitee.com/yuturuishi/ytlabel/tree/v1.0
-
----
 
 ## 授权协议
 
