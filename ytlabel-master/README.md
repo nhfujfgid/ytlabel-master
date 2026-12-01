@@ -117,4 +117,3 @@ Flask + Flask-SocketIO ｜ HTML/CSS/JS ｜ OpenCV/PIL ｜ Socket.IO
 
 - **AI 自动标注**：通过你自行配置的大模型 API（LMStudio、vLLM、ollama、阿里云等本地 / 私有服务）完成，**不依赖 Ultralytics 库**。
 - **网络请求**：仅与本机服务及你配置的本地 / 私有大模型 API 通信，**不向任何外部服务器回传数据、标注内容或运行信息**。
-- **免责**：部署环境、所用模型与数据的合法性由使用者自行负责。ytlabel 按「现状」提供，不作任何担保。
