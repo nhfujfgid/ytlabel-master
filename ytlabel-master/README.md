@@ -89,7 +89,7 @@ Flask + Flask-SocketIO ｜ HTML/CSS/JS ｜ OpenCV/PIL ｜ Socket.IO
 - **彻底移除 Ultralytics 依赖**：删除 `pre_models/` 目录与全部官方 YOLO 预训练权重，仓库零 ultralytics 残留
 - **项目更名**：xclabel → ytlabel（含 `ytlabel.spec`、页面标题、本地设置项）
 - **批量删除优化**：消除标注表 O(N²) 反复读写，新增全局加载遮罩
-- **文档整合**：CHANGELOG 并入 README；设置面板精简；合规说明更新
+
 
 ### v3.0 — 2026/05/19
 - 新增独立训练面板：YOLO11 训练全流程、断点续训、模型测试与下载
